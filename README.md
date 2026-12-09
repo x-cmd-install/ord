@@ -14,15 +14,15 @@ x install ord
 
 ## Code insight
 
-Total: **67,760** lines of code across **293** files in the top 5 languages.
+Total: **67,992** lines of code across **294** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 64,858 | 172 | 10,002 | 232 |
+| Rust | 65,070 | 172 | 10,064 | 232 |
 | Html | 994 | 0 | 0 | 39 |
 | Css | 484 | 109 | 133 | 11 |
 | Handlebars | 354 | 16 | 36 | 1 |
-| Bash | 277 | 20 | 94 | 10 |
+| Bash | 294 | 21 | 101 | 11 |
 
 ## Source
 
@@ -32,37 +32,37 @@ Total: **67,760** lines of code across **293** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `0.29.1` (2026-10-19)
-- **Last commit**: 2026-11-30
+- **Latest**: `0.29.2` (2026-12-09)
+- **Last commit**: 2026-12-09
 - **Assets in release**: 4
 
 ## Popularity
 
-- **Stars**: 3,973 · **Forks**: 1,474 · **Open issues**: 2,152 · **Contributors**: 143
+- **Stars**: 3,973 · **Forks**: 1,473 · **Open issues**: 2,153 · **Contributors**: 143
 
 ## Totals (cumulative)
 
-- **Releases**: 71 · **Merged PRs**: 1674 · **Open PRs**: 19 · **Closed issues**: 1746 · **Open issues**: 406 · **Commits**: 1671
+- **Releases**: 72 · **Merged PRs**: 1680 · **Open PRs**: 19 · **Closed issues**: 1746 · **Open issues**: 407 · **Commits**: 1677
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 0 | 1 | 0 | 0 | 0 | 1 |
-| last60d | 2026-10-09 | 1 | 7 | 0 | 4 | 1 | 5 |
-| 90d | 2026-09-09 | 1 | 12 | 0 | 4 | 1 | 11 |
-| last180d | 2026-06-11 | 3 | 25 | 2 | 7 | 3 | 26 |
-| 360d | 2025-12-13 | 7 | 56 | 19 | 13 | 5 | 58 |
-| last720d | 2024-12-18 | 16 | 175 | 19 | 68 | 59 | 176 |
+| 30d | 2026-11-09 | 1 | 7 | 0 | 0 | 1 | 7 |
+| last60d | 2026-10-10 | 2 | 13 | 0 | 4 | 2 | 11 |
+| 90d | 2026-09-10 | 2 | 18 | 0 | 4 | 2 | 17 |
+| last180d | 2026-06-12 | 4 | 31 | 2 | 7 | 4 | 32 |
+| 360d | 2025-12-14 | 8 | 62 | 19 | 13 | 6 | 64 |
+| last720d | 2024-12-19 | 17 | 177 | 19 | 67 | 59 | 182 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [ord-0.29.1-aarch64-apple-darwin.tar.gz](https://github.com/ordinals/ord/releases/download/0.29.1/ord-0.29.1-aarch64-apple-darwin.tar.gz) | 10.3 MiB | `native/darwin/arm64` |
-| [ord-0.29.1-x86_64-apple-darwin.tar.gz](https://github.com/ordinals/ord/releases/download/0.29.1/ord-0.29.1-x86_64-apple-darwin.tar.gz) | 10.8 MiB | `native/darwin/x64` |
-| [ord-0.29.1-x86_64-pc-windows-msvc.zip](https://github.com/ordinals/ord/releases/download/0.29.1/ord-0.29.1-x86_64-pc-windows-msvc.zip) | 9.4 MiB | `native/win/x64` |
-| [ord-0.29.1-x86_64-unknown-linux-gnu.tar.gz](https://github.com/ordinals/ord/releases/download/0.29.1/ord-0.29.1-x86_64-unknown-linux-gnu.tar.gz) | 11.2 MiB | `native/linux/x64/glibc` |
+| [ord-0.29.2-aarch64-apple-darwin.tar.gz](https://github.com/ordinals/ord/releases/download/0.29.2/ord-0.29.2-aarch64-apple-darwin.tar.gz) | 10.0 MiB | `native/darwin/arm64` |
+| [ord-0.29.2-x86_64-apple-darwin.tar.gz](https://github.com/ordinals/ord/releases/download/0.29.2/ord-0.29.2-x86_64-apple-darwin.tar.gz) | 10.5 MiB | `native/darwin/x64` |
+| [ord-0.29.2-x86_64-pc-windows-msvc.zip](https://github.com/ordinals/ord/releases/download/0.29.2/ord-0.29.2-x86_64-pc-windows-msvc.zip) | 9.4 MiB | `native/win/x64` |
+| [ord-0.29.2-x86_64-unknown-linux-gnu.tar.gz](https://github.com/ordinals/ord/releases/download/0.29.2/ord-0.29.2-x86_64-unknown-linux-gnu.tar.gz) | 10.9 MiB | `native/linux/x64/glibc` |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for ord lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T13:25:53Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T12:40:44Z._
