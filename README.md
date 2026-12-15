@@ -14,11 +14,11 @@ x install ord
 
 ## Code insight
 
-Total: **67,992** lines of code across **294** files in the top 5 languages.
+Total: **68,181** lines of code across **295** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 65,070 | 172 | 10,064 | 232 |
+| Rust | 65,259 | 172 | 10,111 | 233 |
 | Html | 994 | 0 | 0 | 39 |
 | Css | 484 | 109 | 133 | 11 |
 | Handlebars | 354 | 16 | 36 | 1 |
@@ -33,27 +33,27 @@ Total: **67,992** lines of code across **294** files in the top 5 languages.
 ## Release
 
 - **Latest**: `0.29.2` (2026-12-09)
-- **Last commit**: 2026-12-09
+- **Last commit**: 2026-12-15
 - **Assets in release**: 4
 
 ## Popularity
 
-- **Stars**: 3,975 · **Forks**: 1,474 · **Open issues**: 2,153 · **Contributors**: 143
+- **Stars**: 3,976 · **Forks**: 1,473 · **Open issues**: 2,153 · **Contributors**: 143
 
 ## Totals (cumulative)
 
-- **Releases**: 72 · **Merged PRs**: 1680 · **Open PRs**: 19 · **Closed issues**: 1746 · **Open issues**: 407 · **Commits**: 1677
+- **Releases**: 72 · **Merged PRs**: 1681 · **Open PRs**: 19 · **Closed issues**: 1747 · **Open issues**: 406 · **Commits**: 1678
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 1 | 7 | 0 | 0 | 1 | 7 |
-| last60d | 2026-10-15 | 2 | 11 | 0 | 2 | 2 | 8 |
-| 90d | 2026-09-15 | 2 | 17 | 0 | 4 | 2 | 17 |
-| last180d | 2026-06-17 | 4 | 31 | 2 | 7 | 4 | 32 |
-| 360d | 2025-12-19 | 8 | 62 | 19 | 13 | 6 | 63 |
-| last720d | 2024-12-24 | 16 | 172 | 19 | 66 | 55 | 174 |
+| 30d | 2026-11-15 | 1 | 8 | 0 | 1 | 0 | 8 |
+| last60d | 2026-10-16 | 2 | 12 | 0 | 3 | 1 | 9 |
+| 90d | 2026-09-16 | 2 | 18 | 0 | 5 | 1 | 18 |
+| last180d | 2026-06-18 | 4 | 32 | 1 | 8 | 3 | 33 |
+| 360d | 2025-12-20 | 8 | 63 | 19 | 14 | 5 | 64 |
+| last720d | 2024-12-25 | 16 | 173 | 19 | 67 | 54 | 175 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for ord lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T16:36:54Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:23:27Z._
