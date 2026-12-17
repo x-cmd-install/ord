@@ -14,11 +14,11 @@ x install ord
 
 ## Code insight
 
-Total: **68,181** lines of code across **295** files in the top 5 languages.
+Total: **68,286** lines of code across **296** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 65,259 | 172 | 10,111 | 233 |
+| Rust | 65,364 | 170 | 10,136 | 234 |
 | Html | 994 | 0 | 0 | 39 |
 | Css | 484 | 109 | 133 | 11 |
 | Handlebars | 354 | 16 | 36 | 1 |
@@ -33,7 +33,7 @@ Total: **68,181** lines of code across **295** files in the top 5 languages.
 ## Release
 
 - **Latest**: `0.29.2` (2026-12-09)
-- **Last commit**: 2026-12-15
+- **Last commit**: 2026-12-17
 - **Assets in release**: 4
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **68,181** lines of code across **295** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 72 · **Merged PRs**: 1681 · **Open PRs**: 19 · **Closed issues**: 1747 · **Open issues**: 406 · **Commits**: 1678
+- **Releases**: 72 · **Merged PRs**: 1682 · **Open PRs**: 18 · **Closed issues**: 1747 · **Open issues**: 406 · **Commits**: 1679
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 1 | 8 | 0 | 1 | 0 | 8 |
-| last60d | 2026-10-17 | 2 | 12 | 0 | 3 | 1 | 9 |
-| 90d | 2026-09-17 | 2 | 18 | 0 | 5 | 1 | 18 |
-| last180d | 2026-06-19 | 4 | 32 | 1 | 8 | 3 | 33 |
-| 360d | 2025-12-21 | 8 | 63 | 19 | 14 | 5 | 64 |
-| last720d | 2024-12-26 | 16 | 170 | 19 | 67 | 54 | 175 |
+| 30d | 2026-11-17 | 1 | 9 | 0 | 1 | 0 | 9 |
+| last60d | 2026-10-18 | 2 | 13 | 0 | 2 | 1 | 10 |
+| 90d | 2026-09-18 | 2 | 19 | 0 | 5 | 1 | 19 |
+| last180d | 2026-06-20 | 4 | 33 | 1 | 8 | 3 | 34 |
+| 360d | 2025-12-22 | 8 | 64 | 18 | 14 | 5 | 65 |
+| last720d | 2024-12-27 | 16 | 170 | 18 | 67 | 54 | 173 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for ord lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T16:15:00Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T07:01:11Z._
