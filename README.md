@@ -14,11 +14,11 @@ x install ord
 
 ## Code insight
 
-Total: **68,324** lines of code across **296** files in the top 5 languages.
+Total: **68,355** lines of code across **297** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 65,402 | 170 | 10,147 | 234 |
+| Rust | 65,433 | 170 | 10,151 | 235 |
 | Html | 994 | 0 | 0 | 39 |
 | Css | 484 | 109 | 133 | 11 |
 | Handlebars | 354 | 16 | 36 | 1 |
@@ -33,27 +33,27 @@ Total: **68,324** lines of code across **296** files in the top 5 languages.
 ## Release
 
 - **Latest**: `0.29.2` (2026-12-09)
-- **Last commit**: 2026-12-19
+- **Last commit**: 2026-12-25
 - **Assets in release**: 4
 
 ## Popularity
 
-- **Stars**: 3,974 · **Forks**: 1,475 · **Open issues**: 2,154 · **Contributors**: 143
+- **Stars**: 3,974 · **Forks**: 1,475 · **Open issues**: 2,155 · **Contributors**: 143
 
 ## Totals (cumulative)
 
-- **Releases**: 72 · **Merged PRs**: 1685 · **Open PRs**: 18 · **Closed issues**: 1749 · **Open issues**: 405 · **Commits**: 1682
+- **Releases**: 72 · **Merged PRs**: 1686 · **Open PRs**: 18 · **Closed issues**: 1750 · **Open issues**: 405 · **Commits**: 1683
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 1 | 12 | 0 | 2 | 0 | 12 |
-| last60d | 2026-10-25 | 1 | 13 | 0 | 3 | 0 | 13 |
-| 90d | 2026-09-25 | 2 | 22 | 0 | 6 | 1 | 18 |
-| last180d | 2026-06-27 | 4 | 32 | 1 | 9 | 3 | 33 |
-| 360d | 2025-12-29 | 8 | 67 | 18 | 15 | 5 | 68 |
-| last720d | 2025-01-03 | 16 | 173 | 18 | 65 | 53 | 176 |
+| 30d | 2026-11-25 | 1 | 13 | 0 | 3 | 0 | 13 |
+| last60d | 2026-10-26 | 1 | 14 | 0 | 4 | 0 | 14 |
+| 90d | 2026-09-26 | 2 | 20 | 0 | 7 | 1 | 19 |
+| last180d | 2026-06-28 | 4 | 33 | 1 | 10 | 3 | 34 |
+| 360d | 2025-12-30 | 8 | 68 | 18 | 16 | 5 | 69 |
+| last720d | 2025-01-04 | 16 | 174 | 18 | 65 | 52 | 177 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for ord lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T07:07:42Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T07:27:12Z._
