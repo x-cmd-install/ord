@@ -38,22 +38,22 @@ Total: **68,372** lines of code across **297** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 3,976 · **Forks**: 1,474 · **Open issues**: 2,156 · **Contributors**: 142
+- **Stars**: 3,977 · **Forks**: 1,474 · **Open issues**: 2,156 · **Contributors**: 142
 
 ## Totals (cumulative)
 
-- **Releases**: 72 · **Merged PRs**: 1687 · **Open PRs**: 18 · **Closed issues**: 1751 · **Open issues**: 405 · **Commits**: 1684
+- **Releases**: 72 · **Merged PRs**: 1687 · **Open PRs**: 19 · **Closed issues**: 1751 · **Open issues**: 405 · **Commits**: 1684
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 1 | 13 | 0 | 4 | 0 | 13 |
-| last60d | 2026-10-31 | 1 | 15 | 0 | 4 | 0 | 14 |
-| 90d | 2026-10-01 | 2 | 20 | 0 | 8 | 1 | 20 |
-| last180d | 2026-07-03 | 4 | 34 | 0 | 11 | 3 | 35 |
-| 360d | 2026-01-04 | 8 | 68 | 18 | 17 | 5 | 70 |
-| last720d | 2025-01-09 | 16 | 172 | 18 | 64 | 50 | 177 |
+| 30d | 2026-12-01 | 1 | 13 | 1 | 4 | 0 | 13 |
+| last60d | 2026-11-01 | 1 | 15 | 1 | 4 | 0 | 14 |
+| 90d | 2026-10-02 | 2 | 20 | 1 | 8 | 1 | 20 |
+| last180d | 2026-07-04 | 4 | 34 | 1 | 11 | 3 | 35 |
+| 360d | 2026-01-05 | 8 | 68 | 19 | 17 | 5 | 70 |
+| last720d | 2025-01-10 | 16 | 172 | 19 | 64 | 50 | 176 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for ord lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:41:23Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:44:46Z._
